@@ -1,5 +1,5 @@
-import 'package:cadastral_plot/core/models.dart';
-import 'package:cadastral_plot/ui/editor_screen.dart';
+import 'package:smart_geoplot/core/models.dart';
+import 'package:smart_geoplot/ui/editor_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 

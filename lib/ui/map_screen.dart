@@ -210,10 +210,10 @@ class _MapScreenState extends State<MapScreen> {
             icon: const Icon(Icons.my_location, color: Color(0xFF14725A)),
             title: const Text('Use your location?'),
             content: const Text(
-              'TerraPlot uses your location when you choose My Location and '
+              'Smart GeoPlot uses your location when you choose My Location and '
               'may use the last known location to center a new, empty survey '
               'map after you consent. Location is processed on this device '
-              'and is not uploaded to a TerraPlot server. The selected map '
+              'and is not uploaded to a Smart GeoPlot server. The selected map '
               'provider receives requests for the map tiles you view. Read '
               'the privacy details from the home screen.',
             ),

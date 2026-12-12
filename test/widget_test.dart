@@ -1,7 +1,7 @@
-import 'package:cadastral_plot/core/controller.dart';
-import 'package:cadastral_plot/core/local_storage.dart';
-import 'package:cadastral_plot/core/storage/storage_backend.dart';
-import 'package:cadastral_plot/ui/home_screen.dart';
+import 'package:smart_geoplot/core/controller.dart';
+import 'package:smart_geoplot/core/local_storage.dart';
+import 'package:smart_geoplot/core/storage/storage_backend.dart';
+import 'package:smart_geoplot/ui/home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';

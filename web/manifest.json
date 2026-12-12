@@ -1,6 +1,6 @@
 {
-    "name": "TerraPlot - Property Survey",
-    "short_name": "TerraPlot",
+    "name": "Smart GeoPlot - Property Survey",
+    "short_name": "Smart GeoPlot",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#082A26",

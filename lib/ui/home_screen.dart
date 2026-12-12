@@ -130,7 +130,7 @@ class HomeScreen extends StatelessWidget {
             width: 48,
             height: 48,
             fit: BoxFit.cover,
-            semanticLabel: 'TerraPlot app icon',
+            semanticLabel: 'Smart GeoPlot app icon',
           ),
         ),
         const SizedBox(width: 11),

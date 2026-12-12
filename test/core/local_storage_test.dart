@@ -1,6 +1,6 @@
-import 'package:cadastral_plot/core/local_storage.dart';
-import 'package:cadastral_plot/core/models.dart';
-import 'package:cadastral_plot/core/storage/storage_backend.dart';
+import 'package:smart_geoplot/core/local_storage.dart';
+import 'package:smart_geoplot/core/models.dart';
+import 'package:smart_geoplot/core/storage/storage_backend.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 class _MemoryBackend implements StorageBackend {

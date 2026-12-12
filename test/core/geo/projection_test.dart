@@ -1,4 +1,4 @@
-import 'package:cadastral_plot/core/geo/projection.dart';
+import 'package:smart_geoplot/core/geo/projection.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

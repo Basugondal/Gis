@@ -1,5 +1,5 @@
-name: cadastral_plot
-description: Cadastral Plot - local-first Flutter survey app with flutter_map (Leaflet-style tiles), UTM/EPSG support, .CAT plan files and DXF/SHP/PDF export.
+name: smart_geoplot
+description: Smart GeoPlot - local-first Flutter survey app with flutter_map (Leaflet-style tiles), UTM/EPSG support, .CAT plan files and DXF/SHP/PDF export.
 publish_to: 'none'
 version: 1.0.0+1
 

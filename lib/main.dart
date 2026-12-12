@@ -11,18 +11,18 @@ void main() async {
   runApp(
     ChangeNotifierProvider.value(
       value: controller,
-      child: const CadastralPlotApp(),
+      child: const SmartGeoPlotApp(),
     ),
   );
 }
 
-class CadastralPlotApp extends StatelessWidget {
-  const CadastralPlotApp({super.key});
+class SmartGeoPlotApp extends StatelessWidget {
+  const SmartGeoPlotApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'TerraPlot',
+      title: 'Smart GeoPlot',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,

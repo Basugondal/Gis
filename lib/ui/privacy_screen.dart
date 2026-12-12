@@ -15,14 +15,14 @@ class PrivacyScreen extends StatelessWidget {
             title: 'Your survey data',
             body:
                 'Plans and boundary points are stored locally on this device. '
-                'TerraPlot has no account, analytics, advertising SDK, backend, '
+                'Smart GeoPlot has no account, analytics, advertising SDK, backend, '
                 'or automatic survey sync. Exporting or sharing a file happens '
                 'only after you choose an export action.',
           ),
           _PrivacySection(
             icon: Icons.my_location_outlined,
             title: 'Location permission',
-            body: 'Location is optional. TerraPlot asks for permission only '
+            body: 'Location is optional. Smart GeoPlot asks for permission only '
                 'after you agree to the in-app explanation. If allowed, '
                 'location is used in the foreground when you choose My '
                 'Location and may be used to center a new, empty survey map '
@@ -38,7 +38,7 @@ class PrivacyScreen extends StatelessWidget {
                 'provider receives map-tile requests and may receive your IP '
                 'address and information about the requested map area. Their '
                 'own privacy terms apply. Survey plans are not uploaded to a '
-                'TerraPlot server.',
+                'Smart GeoPlot server.',
           ),
           _PrivacySection(
             icon: Icons.delete_outline,

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:cadastral_plot/core/geo/formats.dart';
+import 'package:smart_geoplot/core/geo/formats.dart';
 
 void main() {
   group('parseBearing', () {
